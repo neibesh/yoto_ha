@@ -1,13 +1,13 @@
 {
-  "domain": "yoto_v2",
-  "name": "Yoto v2",
-  "codeowners": ["@cdnninja"],
-  "config_flow": true,
-  "documentation": "https://github.com/cdnninja/yoto_ha/blob/master/yoto_ha2/README.md",
-  "integration_type": "hub",
-  "iot_class": "local_push",
-  "issue_tracker": "https://github.com/cdnninja/yoto_ha/issues",
-  "loggers": ["yoto_v2", "yoto_api"],
-  "requirements": ["yoto-api>=3.1.5"],
-  "version": "1.0.0"
+	"domain": "yoto_v2",
+	"name": "Yoto v2",
+	"codeowners": ["@neibesh"],
+	"config_flow": true,
+	"documentation": "https://github.com/neibesh/yoto_ha/blob/master/yoto_ha2/README.md",
+	"integration_type": "hub",
+	"iot_class": "local_push",
+	"issue_tracker": "https://github.com/neibesh/yoto_ha/issues",
+	"loggers": ["yoto_v2", "yoto_api"],
+	"requirements": ["yoto-api>=3.1.5"],
+	"version": "1.0.0"
 }
