@@ -1,0 +1,34 @@
+{
+  "title": "Yoto v2",
+  "config": {
+    "progress": {
+      "wait_for_device": "Para autenticar, abra o seguinte URL e inicie sessão na Yoto:\n{url}"
+    },
+    "step": {
+      "reauth_confirm": {
+        "title": "Yoto v2 - Reautenticação",
+        "description": "A sua conta não conseguiu autenticar. Clique em Enviar para iniciar sessão novamente."
+      }
+    },
+    "abort": {
+      "already_configured": "Dispositivo já configurado",
+      "reauth_successful": "Reautenticação concluída"
+    },
+    "error": {
+      "invalid_auth": "Falha no login nos servidores Yoto. Utilize a aplicação oficial e tente novamente.",
+      "unknown": "Erro desconhecido"
+    }
+  },
+  "services": {
+    "update": {
+      "name": "Atualizar",
+      "description": "Atualizar dados do leitor a partir da Yoto",
+      "fields": {
+        "device_id": {
+          "name": "Leitor",
+          "description": "Leitor alvo"
+        }
+      }
+    }
+  }
+}
